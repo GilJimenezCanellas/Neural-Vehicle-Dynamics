@@ -3,3 +3,6 @@
 *.iml
 *.xml
 *.iws
+.venv
+dataset.pt
+nn_checkpoint.pt
