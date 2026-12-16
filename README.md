@@ -4,4 +4,4 @@ Course project for **Machine Learning (SC42165)** at **TU Delft**.
 
 This project builds and trains a neural network to learn the dynamics of a bicycle vehicle model.
 
-![Model trajectory comparison](trajectory_plot.png)
+![Neural-network prediction compared with the ground-truth model](nn-vs-oracle-trajectory.png)
